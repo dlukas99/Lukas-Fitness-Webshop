@@ -1,0 +1,44 @@
+<nav class="navbar">
+  <a href="/pages/start.html" class="nav-left">
+    <img src="/images/logo.png" alt="Lukas Fitness Logo" class="logo">
+  </a>
+
+  <ul class="nav-center">
+    <li><a href="/pages/products/proteini.html">Proteini</a></li>
+    <li><a href="/pages/products/vitamini.html">Vitamini</a></li>
+    <li class="dropdown">
+      <a href="/pages/products/fitness-oprema.html" class="dropdown-toggle">
+        Fitness oprema ▾
+      </a>
+      <ul class="dropdown-content">
+        <li><a href="/pages/products/fitness-oprema/oprema-vijace.html">Vijače</a></li>
+        <li><a href="/pages/products/fitness-oprema/oprema-bench.html">Bench klupe</a></li>
+        <li><a href="/pages/products/fitness-oprema/oprema-utezi.html">Utezi</a></li>
+      </ul>
+    </li>
+  </ul>
+
+  <div class="nav-right">
+    <form class="search-form" action="/pages/search.html" method="GET">
+      <input type="text" name="q" id="search-input" placeholder="Potraži proizvod" required>
+      <button type="submit">
+        <img src="/images/search.png" alt="Pretraži">
+      </button>
+    </form>
+
+    <a href="/pages/admin/admin-panel.html" id="admin-link" title="Admin">
+      <img src="/images/admin.png" alt="Admin">
+    </a>
+
+    <button id="logout-btn-right" class="logout-btn" onclick="logout()">Odjava</button>
+
+    <a href="/pages/profile.html" title="Profil" id="profile-link">
+      <img src="/images/profil.png" alt="Profil">
+    </a>
+
+    <a href="/pages/cart.html" title="Košarica" id="cart-link">
+      <img src="/images/kosarica.png" alt="Košarica">
+    </a>
+  </div>
+</nav>
+

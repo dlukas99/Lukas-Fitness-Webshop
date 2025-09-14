@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <title>Fitness Shop - Prijava i Registracija</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div id="navbar-placeholder"></div>
+
+  <main>
+    <div class="auth-container">
+      <h1 class="center-text">Dobrodošli!</h1>
+
+      <h2>Registracija</h2>
+      <form onsubmit="registerUser(event)">
+        <input type="text" id="regUsername" placeholder="Korisničko ime" required>
+        <input type="password" id="regPassword" placeholder="Lozinka" required>
+        <button type="submit">Registriraj</button>
+      </form>
+
+      <h2>Prijava</h2>
+      <form onsubmit="loginUser(event)">
+        <input type="text" id="loginUsername" placeholder="Korisničko ime" required>
+        <input type="password" id="loginPassword" placeholder="Lozinka" required>
+        <button type="submit">Prijavi se</button>
+      </form>
+    </div>
+  </main>
+
+  <div id="footer-placeholder"></div>
+</body>
+</html>
